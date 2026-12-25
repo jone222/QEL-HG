@@ -1,0 +1,38 @@
+{
+  "sizes": {
+    "drug": 1176,
+    "microbe": 565,
+    "disease": 452
+  },
+  "columns": [
+    "drug",
+    "microbe",
+    "disease"
+  ],
+  "index_base": 0,
+  "branches": {
+    "drug": [
+      "morgan",
+      "molformer"
+    ],
+    "microbe": [
+      "taxonomy",
+      "sapbert"
+    ],
+    "disease": [
+      "mesh",
+      "doid",
+      "sapbert"
+    ]
+  },
+  "protocols": [
+    "hard",
+    "random",
+    "replacement",
+    "cold_drug",
+    "cold_microbe",
+    "cold_disease",
+    "hard_1to5",
+    "hard_1to10"
+  ]
+}

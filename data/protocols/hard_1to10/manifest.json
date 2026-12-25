@@ -1,0 +1,71 @@
+{
+  "task": "hard_1to10",
+  "sizes": [
+    1176,
+    565,
+    452
+  ],
+  "columns": [
+    "drug",
+    "microbe",
+    "disease"
+  ],
+  "index_base": 0,
+  "mode": "binary",
+  "counts": {
+    "train_facts.npy": [
+      43052,
+      3
+    ],
+    "train.npz": {
+      "positive": [
+        43052,
+        3
+      ],
+      "negative": [
+        430520,
+        3
+      ]
+    },
+    "valid.npz": {
+      "positive": [
+        5381,
+        3
+      ],
+      "negative": [
+        53810,
+        3
+      ]
+    },
+    "test.npz": {
+      "positive": [
+        5382,
+        3
+      ],
+      "negative": [
+        53820,
+        3
+      ]
+    },
+    "independent.npz": {
+      "positive": [
+        5980,
+        3
+      ],
+      "negative": [
+        59800,
+        3
+      ]
+    }
+  },
+  "sha256": {
+    "train_facts.npy": "11014e1902119e5bd89f94c5317365c81a0a4e8598f54506e169f6b71f5b6894",
+    "train.npz": "8b9a5674d1070686073c8dff57fa6c3dad3be6b3e491f5ab65af7a7b9758d23a",
+    "valid.npz": "d89a7809d1bb8965f5057cd11fea165f95a517dc66cc7baf320dcffcd385d03e",
+    "test.npz": "ddfef830f86c0ffef46276f753a252f7cf9c8bc1c83726bb31606cb38ec66887",
+    "independent.npz": "de224939dec5763d3febbf65275573ec234712c6dd5c481166e6240f71edcdcb"
+  },
+  "support": "train_facts.npy only",
+  "masking": "strict_dm_ms",
+  "frozen_candidates": true
+}
